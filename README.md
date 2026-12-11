@@ -1,0 +1,89 @@
+# Joseph's Project Tracker
+
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-10 23:32 EST**.
+
+> Published from the GitHub API every day. Private repos aren't listed.
+
+## Overview
+
+| Project | Status | Last activity | Open PRs | Open issues | CI |
+|---|---|---|---|---|---|
+| [crucible](https://github.com/killerfrost22/crucible) | Quiet for 2 weeks | Nov 24 | 1 | 0 | failing |
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 2 weeks | Nov 21 | 0 | 2 | — |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 7 weeks | Oct 19 | 0 | 0 | passing |
+| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 2 weeks | Nov 20 | 0 | 0 | — |
+
+## Apps
+
+### crucible
+
+**Quiet for 2 weeks** · last activity Nov 24 · TypeScript · CI failing
+
+A MoE style decision helper
+
+- **Latest**:
+  - Nov 24 · [Update the Crucible finals slides and PDF](https://github.com/killerfrost22/crucible/commit/d8170a6aa0e893ea013a99241b3c7120ab9ecaa5)
+  - Nov 16 · [Under the hood: section links keep the build effect running](https://github.com/killerfrost22/crucible/commit/0ae6b799c5b10dc098a1a34e4754c75a985afaf8)
+  - Nov 16 · [Add the Route 1 lease meeting to Start from an example](https://github.com/killerfrost22/crucible/commit/6e65dcbb4dff900f3ddad5a7ea746925eda16599)
+- **Open PRs**: [1](https://github.com/killerfrost22/crucible/pulls)
+  - [#1 Restore saved meetings from My decisions](https://github.com/killerfrost22/crucible/pull/1)
+- **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
+
+### fixplease.work
+
+**Quiet for 2 weeks** · last activity Nov 21 · TypeScript
+
+find out who is responsible for the public problem and draft email for you
+
+- **Latest**:
+  - Nov 20 · [docs: gbs.fixplease.work is live; record the go-live checks](https://github.com/killerfrost22/fixplease.work/commit/25284a673e8cc63fccf532ff48378b3a33937a1b)
+  - Nov 20 · [docs: record that production rate limits aren't per visitor](https://github.com/killerfrost22/fixplease.work/commit/270a52117a164af39fc2754b36edbe6a8b3b8e6c)
+  - Nov 20 · [fix: serve a robots.txt; record the Nov 20 live check](https://github.com/killerfrost22/fixplease.work/commit/a086ddcaf3c24f2327b4134482112a5fd3c87b00)
+- **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
+  - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
+  - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
+- **Links**: [repo](https://github.com/killerfrost22/fixplease.work) · [site](https://fixplease.work)
+
+## Hackathons & prototypes
+
+### HackUmass-26-MealScholar
+
+**Quiet for 3 weeks** · last activity Nov 18 · fork · Python · CI failing
+
+- **Latest**:
+  - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
+  - Nov 18 · [Remove sign-in and UMass Dining data; nutrition comes from USDA only](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/f7c5a91121591bcd28a73e55cbcb11386a906d1b)
+  - Nov 15 · [Merge pull request #174 from hershey-harsh/landing-videos-head](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/5112f9683b90c929aa8047a233e84dabd85ac23f)
+- **Open**: no PRs or issues
+- **People**: [@hershey-harsh](https://github.com/hershey-harsh), [@killerfrost22](https://github.com/killerfrost22)
+- **Links**: [repo](https://github.com/killerfrost22/HackUmass-26-MealScholar) · [site](https://mealscholar.health) · [upstream](https://github.com/hershey-harsh/HackUmass-26-MealScholar)
+
+### technica2026-EarthVanguard
+
+**Quiet for 7 weeks** · last activity Oct 19 · JavaScript · CI passing
+
+We are the of the Earth guardians
+
+- **Latest**:
+  - Oct 19 · [Bring the website's build status up to date](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/ff5ff14432a937e9e3b2388d6678345e56a55881)
+  - Oct 19 · [Run the smoke suite on pull requests and refresh the docs](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/769dc4db007c99e0399ad510f3a5488494b12bfb)
+  - Oct 19 · [Fix boss bomb damage, pod losses, Puff's mic and audio unlock](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/e63e77dd1ea59688f086ff801c383c23eece2a0b)
+- **Open**: no PRs or issues
+- **People**: [@killerfrost22](https://github.com/killerfrost22), [@ruijie-chen-1](https://github.com/ruijie-chen-1)
+- **Links**: [repo](https://github.com/killerfrost22/technica2026-EarthVanguard)
+
+## Personal
+
+### killerfrost22
+
+**Quiet for 2 weeks** · last activity Nov 20
+
+aha-Myhomepage
+
+- **Latest**:
+  - Nov 20 · [Update README to streamline personal info](https://github.com/killerfrost22/killerfrost22/commit/af5f2a822c0cd82d53bda6e89f1c6e4ce08ae4da)
+  - Nov 20 · [Update icon display settings in README](https://github.com/killerfrost22/killerfrost22/commit/7f80a1b196bceb7d4483fa24197712b9c05258d9)
+  - Nov 20 · [Update tech icons in README.md](https://github.com/killerfrost22/killerfrost22/commit/42318aace03b8cacca09daa12c7cc3f666f4cebf)
+- **Open**: no PRs or issues
+- **Links**: [repo](https://github.com/killerfrost22/killerfrost22)

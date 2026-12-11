@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Project Tracker</title>
+<style>
+  :root { color-scheme: light dark;
+          --bg:#f7f7f5; --card:#fff; --ink:#1c1d1f; --mute:#6b6f76; --line:#e4e4e0; --accent:#8a1c1c; --hover:#faf3f3;
+          --g:#1f7a4d; --gb:#e4f3ea; --y:#8a6100; --yb:#fbf0d0; --d:#5d6168; --db:#ececea; --r:#a3261b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151618; --card:#1d1e21; --ink:#e6e6e3; --mute:#9b9fa6; --line:#2f3135; --accent:#e58b8b; --hover:#2a2124;
+            --g:#7ccf9f; --gb:#18301f; --y:#e3bd5a; --yb:#352b10; --d:#a6aab1; --db:#2a2c30; --r:#f2958b; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 18px 60px; }
+  a { color: var(--accent); }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: var(--mute); font-size: 13px; margin-bottom: 22px; }
+  h2 { font-size: 16px; margin: 30px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .stats { display:flex; flex-wrap:wrap; gap:10px; margin-bottom: 8px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 16px; min-width:110px; }
+  .stat b { display:block; font-size:22px; line-height:1.2; }
+  .stat span { color:var(--mute); font-size:12px; }
+  .wait { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:8px; padding:4px 16px; }
+  .wait > div { padding:10px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  .wait > div:last-child { border-bottom:0; }
+  .wait a { color:inherit; }
+  .kind { font-size:12px; font-weight:600; color:var(--accent); margin-right:8px; }
+  .kind.ci { color:var(--r); }
+  .proj { color:var(--mute); font-size:13px; margin-right:6px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; min-width:0; }
+  .head { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:4px; }
+  .head h3 { font-size:17px; margin:0; }
+  .head h3 a { color:inherit; text-decoration:none; }
+  .head h3 a:hover { text-decoration:underline; }
+  .pill { font-size:12px; padding:1px 9px; border-radius:99px; white-space:nowrap; }
+  .active { color:var(--g); background:var(--gb); }
+  .quiet { color:var(--y); background:var(--yb); }
+  .dormant { color:var(--d); background:var(--db); }
+  .tag { font-size:11.5px; color:var(--mute); border:1px solid var(--line); border-radius:6px; padding:0 6px; }
+  .meta { color:var(--mute); font-size:13px; margin-bottom:8px; }
+  .build.passing { color:var(--g); }
+  .build.failing { color:var(--r); font-weight:600; }
+  .build.pending { color:var(--y); }
+  .card p, .row { margin:6px 0; overflow-wrap:anywhere; }
+  .lbl { display:inline-block; font-size:12px; font-weight:600; color:var(--mute); margin-right:6px; }
+  .row ul { margin:2px 0 4px; padding-left:18px; }
+  .row li a { color:inherit; text-decoration:none; }
+  .row li a:hover { color:var(--accent); text-decoration:underline; }
+  .date, .by { color:var(--mute); font-size:13px; }
+  .links { margin-top:10px; display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { font-size:13px; text-decoration:none; border:1px solid var(--line); border-radius:6px; padding:2px 9px; }
+  .links a:hover { background:var(--hover); }
+  footer { color:var(--mute); font-size:12.5px; margin-top:34px; border-top:1px solid var(--line); padding-top:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title"></h1>
+  <div class="sub" id="sub"></div>
+  <div class="stats" id="stats"></div>
+  <section id="attention">
+    <h2>Needs attention</h2>
+    <div class="wait" id="wait"></div>
+  </section>
+  <div id="groups"></div>
+  <footer id="foot"></footer>
+</main>
+<script id="data" type="application/json">{"title":"Joseph's Project Tracker","owner":"killerfrost22","updated":"2026-12-10 23:32 EST","waiting":[],"groups":[{"name":"Apps","projects":[{"name":"crucible","repo":"killerfrost22/crucible","url":"https://github.com/killerfrost22/crucible","private":false,"fork":false,"archived":false,"language":"TypeScript","stars":0,"status":"quiet","statusText":"Quiet for 2 weeks","last":"Nov 24","lastISO":"2026-11-25T02:00:32Z","summary":"A MoE style decision helper","next":"","note":"","branch":"main","ci":"failing","latest":[{"text":"Update the Crucible finals slides and PDF","date":"Nov 24","url":"https://github.com/killerfrost22/crucible/commit/d8170a6aa0e893ea013a99241b3c7120ab9ecaa5"},{"text":"Under the hood: section links keep the build effect running","date":"Nov 16","url":"https://github.com/killerfrost22/crucible/commit/0ae6b799c5b10dc098a1a34e4754c75a985afaf8"},{"text":"Add the Route 1 lease meeting to Start from an example","date":"Nov 16","url":"https://github.com/killerfrost22/crucible/commit/6e65dcbb4dff900f3ddad5a7ea746925eda16599"}],"prs":{"total":1,"url":"https://github.com/killerfrost22/crucible/pulls","items":[{"number":1,"title":"Restore saved meetings from My decisions","url":"https://github.com/killerfrost22/crucible/pull/1","author":"killerfrost22","draft":false}]},"issues":{"total":0,"url":"https://github.com/killerfrost22/crucible/issues","items":[]},"people":[],"links":[{"t":"repo","u":"https://github.com/killerfrost22/crucible"},{"t":"site","u":"https://terp.study"}]},{"name":"fixplease.work","repo":"killerfrost22/fixplease.work","url":"https://github.com/killerfrost22/fixplease.work","private":false,"fork":false,"archived":false,"language":"TypeScript","stars":0,"status":"quiet","statusText":"Quiet for 2 weeks","last":"Nov 21","lastISO":"2026-11-21T14:27:25Z","summary":"find out who is responsible for the public problem and draft email for you","next":"","note":"","branch":"main","ci":"","latest":[{"text":"docs: gbs.fixplease.work is live; record the go-live checks","date":"Nov 20","url":"https://github.com/killerfrost22/fixplease.work/commit/25284a673e8cc63fccf532ff48378b3a33937a1b"},{"text":"docs: record that production rate limits aren't per visitor","date":"Nov 20","url":"https://github.com/killerfrost22/fixplease.work/commit/270a52117a164af39fc2754b36edbe6a8b3b8e6c"},{"text":"fix: serve a robots.txt; record the Nov 20 live check","date":"Nov 20","url":"https://github.com/killerfrost22/fixplease.work/commit/a086ddcaf3c24f2327b4134482112a5fd3c87b00"}],"prs":{"total":0,"url":"https://github.com/killerfrost22/fixplease.work/pulls","items":[]},"issues":{"total":2,"url":"https://github.com/killerfrost22/fixplease.work/issues","items":[{"number":8,"title":"Remove a teammate's personal email address from the public repo","url":"https://github.com/killerfrost22/fixplease.work/issues/8","author":"killerfrost22"},{"number":7,"title":"Commit metadata exposes personal email addresses","url":"https://github.com/killerfrost22/fixplease.work/issues/7","author":"killerfrost22"}]},"people":[],"links":[{"t":"repo","u":"https://github.com/killerfrost22/fixplease.work"},{"t":"site","u":"https://fixplease.work"}]}]},{"name":"Hackathons & prototypes","projects":[{"name":"HackUmass-26-MealScholar","repo":"killerfrost22/HackUmass-26-MealScholar","url":"https://github.com/killerfrost22/HackUmass-26-MealScholar","private":false,"fork":true,"archived":false,"language":"Python","stars":0,"status":"quiet","statusText":"Quiet for 3 weeks","last":"Nov 18","lastISO":"2026-11-19T01:21:31Z","summary":"","next":"","note":"","branch":"main","ci":"failing","latest":[{"text":"Merge pull request #1 from killerfrost22/remove-login-umass-data","date":"Nov 18","url":"https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3"},{"text":"Remove sign-in and UMass Dining data; nutrition comes from USDA only","date":"Nov 18","url":"https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/f7c5a91121591bcd28a73e55cbcb11386a906d1b"},{"text":"Merge pull request #174 from hershey-harsh/landing-videos-head","date":"Nov 15","url":"https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/5112f9683b90c929aa8047a233e84dabd85ac23f"}],"prs":{"total":0,"url":"https://github.com/killerfrost22/HackUmass-26-MealScholar/pulls","items":[]},"issues":{"total":0,"url":"https://github.com/killerfrost22/HackUmass-26-MealScholar/issues","items":[]},"people":["hershey-harsh","killerfrost22"],"links":[{"t":"repo","u":"https://github.com/killerfrost22/HackUmass-26-MealScholar"},{"t":"site","u":"https://mealscholar.health"},{"t":"upstream","u":"https://github.com/hershey-harsh/HackUmass-26-MealScholar"}]},{"name":"technica2026-EarthVanguard","repo":"killerfrost22/technica2026-EarthVanguard","url":"https://github.com/killerfrost22/technica2026-EarthVanguard","private":false,"fork":false,"archived":false,"language":"JavaScript","stars":0,"status":"quiet","statusText":"Quiet for 7 weeks","last":"Oct 19","lastISO":"2026-10-19T06:31:05Z","summary":"We are the of the Earth guardians","next":"","note":"","branch":"main","ci":"passing","latest":[{"text":"Bring the website's build status up to date","date":"Oct 19","url":"https://github.com/killerfrost22/technica2026-EarthVanguard/commit/ff5ff14432a937e9e3b2388d6678345e56a55881"},{"text":"Run the smoke suite on pull requests and refresh the docs","date":"Oct 19","url":"https://github.com/killerfrost22/technica2026-EarthVanguard/commit/769dc4db007c99e0399ad510f3a5488494b12bfb"},{"text":"Fix boss bomb damage, pod losses, Puff's mic and audio unlock","date":"Oct 19","url":"https://github.com/killerfrost22/technica2026-EarthVanguard/commit/e63e77dd1ea59688f086ff801c383c23eece2a0b"}],"prs":{"total":0,"url":"https://github.com/killerfrost22/technica2026-EarthVanguard/pulls","items":[]},"issues":{"total":0,"url":"https://github.com/killerfrost22/technica2026-EarthVanguard/issues","items":[]},"people":["killerfrost22","ruijie-chen-1"],"links":[{"t":"repo","u":"https://github.com/killerfrost22/technica2026-EarthVanguard"}]}]},{"name":"Personal","projects":[{"name":"killerfrost22","repo":"killerfrost22/killerfrost22","url":"https://github.com/killerfrost22/killerfrost22","private":false,"fork":false,"archived":false,"language":"","stars":0,"status":"quiet","statusText":"Quiet for 2 weeks","last":"Nov 20","lastISO":"2026-11-20T05:08:13Z","summary":"aha-Myhomepage","next":"","note":"","branch":"main","ci":"","latest":[{"text":"Update README to streamline personal info","date":"Nov 20","url":"https://github.com/killerfrost22/killerfrost22/commit/af5f2a822c0cd82d53bda6e89f1c6e4ce08ae4da"},{"text":"Update icon display settings in README","date":"Nov 20","url":"https://github.com/killerfrost22/killerfrost22/commit/7f80a1b196bceb7d4483fa24197712b9c05258d9"},{"text":"Update tech icons in README.md","date":"Nov 20","url":"https://github.com/killerfrost22/killerfrost22/commit/42318aace03b8cacca09daa12c7cc3f666f4cebf"}],"prs":{"total":0,"url":"https://github.com/killerfrost22/killerfrost22/pulls","items":[]},"issues":{"total":0,"url":"https://github.com/killerfrost22/killerfrost22/issues","items":[]},"people":[],"links":[{"t":"repo","u":"https://github.com/killerfrost22/killerfrost22"}]}]}],"public":true}</script>
+<script>
+const d = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const link = (url, html) => `<a href="${/^https?:\/\//i.test(url) ? esc(url) : "#"}" target="_blank" rel="noopener">${html}</a>`;
+const ago = iso => {
+  const days = Math.floor((Date.now() - Date.parse(iso)) / 864e5);
+  return days < 1 ? "today" : days < 2 ? "yesterday" : days < 60 ? `${days} days ago` : `${Math.floor(days / 30)} months ago`;
+};
+const KIND = {todo: "To-do", ci: "CI", review: "Review", issue: "Issue", stale: "Stale PR"};
+const all = d.groups.flatMap(g => g.projects);
+const count = status => all.filter(p => p.status === status).length;
+const open = key => all.reduce((n, p) => n + p[key].total, 0);
+
+const pub = Boolean(d.public);
+document.title = d.title;
+$("title").textContent = d.title;
+$("sub").innerHTML = `${pub ? "Public GitHub projects" : "GitHub projects"} of ${link("https://github.com/" + d.owner, "@" + esc(d.owner))} · data as of ${esc(d.updated)}`;
+$("stats").innerHTML = [[all.length, "project", "projects"], [count("active"), "active"], [count("quiet"), "quiet"], [count("dormant"), "dormant"],
+  ...(pub ? [] : [[d.waiting.length, "needs attention", "need attention"]]), [open("prs"), "open PR", "open PRs"], [open("issues"), "open issue", "open issues"]]
+  .map(([v, one, many = one]) => `<div class="stat"><b>${v}</b><span>${v === 1 ? one : many}</span></div>`).join("");
+if (pub) $("attention").remove();
+else $("wait").innerHTML = d.waiting.map(w => `<div><span class="kind ${esc(w.kind)}">${KIND[w.kind]}</span>` +
+  `<span class="proj">${esc(w.project)}</span>${w.url ? link(w.url, esc(w.text)) : esc(w.text)}</div>`).join("")
+  || `<div>Nothing is waiting on you.</div>`;
+$("foot").innerHTML = pub ? "Updated every day from the GitHub API. Private repositories aren't listed."
+  : "Pulled from the GitHub API by <code>sync.py</code>. Groups, notes and to-dos come from <code>tracker.json</code>. Run <code>python3 sync.py</code> to refresh.";
+
+const row = (label, html) => `<div class="row"><span class="lbl">${label}</span>${html}</div>`;
+const entry = i => `<li>${link(i.url, `#${i.number} ${esc(i.title)}`)}` +
+  `${i.author.toLowerCase() !== d.owner.toLowerCase() ? ` <span class="by">@${esc(i.author)}</span>` : ""}` +
+  `${i.draft ? ` <span class="by">draft</span>` : ""}</li>`;
+const openList = (o, noun) => o.total ? `<div>${link(o.url, `${o.total} ${noun}${o.total > 1 ? "s" : ""}`)}<ul>` +
+  o.items.slice(0, 3).map(entry).join("") + (o.total > 3 ? `<li>${link(o.url, `${o.total - 3} more`)}</li>` : "") + `</ul></div>` : "";
+const card = p => `<article class="card">
+  <div class="head"><h3>${link(p.url, esc(p.name))}</h3><span class="pill ${esc(p.status)}">${esc(p.statusText)}</span>${
+    ["private", "fork", "archived"].filter(f => p[f]).map(f => `<span class="tag">${f}</span>`).join("")}</div>
+  <div class="meta">${[`last activity ${esc(p.last)} (${ago(p.lastISO)})`, p.language && esc(p.language),
+    p.ci && `<span class="build ${esc(p.ci)}">CI ${esc(p.ci)}</span>`, p.stars && `★ ${p.stars}`].filter(Boolean).join(" · ")}</div>
+  ${p.summary ? `<p>${esc(p.summary)}</p>` : ""}
+  ${row("Latest", p.latest.length ? `<ul>${p.latest.map(c => `<li><span class="date">${esc(c.date)}</span> ${link(c.url, esc(c.text))}</li>`).join("")}</ul>` : "no commits yet")}
+  ${p.next ? row("Next", esc(p.next)) : ""}
+  ${p.note ? row("Note", esc(p.note)) : ""}
+  ${row("Open", openList(p.prs, "PR") + openList(p.issues, "issue") || "no PRs or issues")}
+  ${p.people.length ? row("People", p.people.map(u => link("https://github.com/" + u, "@" + esc(u))).join(", ")) : ""}
+  <div class="links">${p.links.map(l => link(l.u, `${esc(l.t)} ↗`)).join("")}</div>
+</article>`;
+$("groups").innerHTML = d.groups.map(g => `<h2>${esc(g.name)}</h2><div class="grid">${g.projects.map(card).join("")}</div>`).join("");
+</script>
+</body>
+</html>
