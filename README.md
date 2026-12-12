@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-10 23:32 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-11 23:22 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -12,7 +12,8 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 2 weeks | Nov 21 | 0 | 2 | — |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 7 weeks | Oct 19 | 0 | 0 | passing |
-| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 2 weeks | Nov 20 | 0 | 0 | — |
+| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 11 | 0 | 0 | — |
 
 ## Apps
 
@@ -20,7 +21,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 **Quiet for 2 weeks** · last activity Nov 24 · TypeScript · CI failing
 
-A MoE style decision helper
+A MoE style decision helper for small business
 
 - **Latest**:
   - Nov 24 · [Update the Crucible finals slides and PDF](https://github.com/killerfrost22/crucible/commit/d8170a6aa0e893ea013a99241b3c7120ab9ecaa5)
@@ -77,7 +78,7 @@ We are the of the Earth guardians
 
 ### killerfrost22
 
-**Quiet for 2 weeks** · last activity Nov 20
+**Quiet for 3 weeks** · last activity Nov 20
 
 aha-Myhomepage
 
@@ -87,3 +88,17 @@ aha-Myhomepage
   - Nov 20 · [Update tech icons in README.md](https://github.com/killerfrost22/killerfrost22/commit/42318aace03b8cacca09daa12c7cc3f666f4cebf)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/killerfrost22)
+
+## Other
+
+### superchess
+
+**Active** · last activity Dec 11 · JavaScript
+
+A super gamemode for a regular chess game
+
+- **Latest**:
+  - Dec 11 · [claude migration](https://github.com/killerfrost22/superchess/commit/c09c6767c5a2b3504640b333c9121a103123f902)
+  - Dec 11 · [Initial commit](https://github.com/killerfrost22/superchess/commit/dc5a7b08117ae5a5383f1d36d52dd93ce7646c86)
+- **Open**: no PRs or issues
+- **Links**: [repo](https://github.com/killerfrost22/superchess)
