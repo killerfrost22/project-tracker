@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-11 23:22 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-12 22:04 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -9,7 +9,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
 | [crucible](https://github.com/killerfrost22/crucible) | Quiet for 2 weeks | Nov 24 | 1 | 0 | failing |
-| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 2 weeks | Nov 21 | 0 | 2 | — |
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 3 weeks | Nov 21 | 0 | 2 | — |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 7 weeks | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
@@ -33,7 +33,7 @@ A MoE style decision helper for small business
 
 ### fixplease.work
 
-**Quiet for 2 weeks** · last activity Nov 21 · TypeScript
+**Quiet for 3 weeks** · last activity Nov 21 · TypeScript
 
 find out who is responsible for the public problem and draft email for you
 
