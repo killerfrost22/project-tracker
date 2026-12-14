@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-12 22:04 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-13 21:34 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,12 +8,12 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
-| [crucible](https://github.com/killerfrost22/crucible) | Quiet for 2 weeks | Nov 24 | 1 | 0 | failing |
+| [crucible](https://github.com/killerfrost22/crucible) | Quiet for 2 weeks | Nov 24 | 0 | 0 | failing |
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 3 weeks | Nov 21 | 0 | 2 | — |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 7 weeks | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 11 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 13 | 0 | 0 | — |
 
 ## Apps
 
@@ -27,8 +27,7 @@ A MoE style decision helper for small business
   - Nov 24 · [Update the Crucible finals slides and PDF](https://github.com/killerfrost22/crucible/commit/d8170a6aa0e893ea013a99241b3c7120ab9ecaa5)
   - Nov 16 · [Under the hood: section links keep the build effect running](https://github.com/killerfrost22/crucible/commit/0ae6b799c5b10dc098a1a34e4754c75a985afaf8)
   - Nov 16 · [Add the Route 1 lease meeting to Start from an example](https://github.com/killerfrost22/crucible/commit/6e65dcbb4dff900f3ddad5a7ea746925eda16599)
-- **Open PRs**: [1](https://github.com/killerfrost22/crucible/pulls)
-  - [#1 Restore saved meetings from My decisions](https://github.com/killerfrost22/crucible/pull/1)
+- **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
 
 ### fixplease.work
@@ -93,12 +92,13 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 11 · JavaScript
+**Active** · last activity Dec 13 · JavaScript
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 11 · [claude migration](https://github.com/killerfrost22/superchess/commit/c09c6767c5a2b3504640b333c9121a103123f902)
-  - Dec 11 · [Initial commit](https://github.com/killerfrost22/superchess/commit/dc5a7b08117ae5a5383f1d36d52dd93ce7646c86)
+  - Dec 13 · [bot: power captures in quiescence, Hard at depth 5, forget taken-back…](https://github.com/killerfrost22/superchess/commit/274db6903d0fc93945f07e73bdda758ee302ccb1)
+  - Dec 12 · [Protect game progress and improve power controls across devices](https://github.com/killerfrost22/superchess/commit/bb42150cee552e7b070c601e720f4aff257b8c6d)
+  - Dec 11 · [docs: SPEC §4 describes both online transports](https://github.com/killerfrost22/superchess/commit/09b47c4f0c3a14a0548b3b74f317fc4d52646b76)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
