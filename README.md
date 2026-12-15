@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-13 21:34 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-15 03:48 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -11,9 +11,9 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [crucible](https://github.com/killerfrost22/crucible) | Quiet for 2 weeks | Nov 24 | 0 | 0 | failing |
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 3 weeks | Nov 21 | 0 | 2 | — |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
-| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 7 weeks | Oct 19 | 0 | 0 | passing |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 8 weeks | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 13 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 14 | 0 | 0 | — |
 
 ## Apps
 
@@ -61,7 +61,7 @@ find out who is responsible for the public problem and draft email for you
 
 ### technica2026-EarthVanguard
 
-**Quiet for 7 weeks** · last activity Oct 19 · JavaScript · CI passing
+**Quiet for 8 weeks** · last activity Oct 19 · JavaScript · CI passing
 
 We are the of the Earth guardians
 
@@ -92,13 +92,13 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 13 · JavaScript
+**Active** · last activity Dec 14 · JavaScript
 
 A super gamemode for a regular chess game
 
 - **Latest**:
+  - Dec 14 · [online: two resignations that cross make a draw; the opponent must pl…](https://github.com/killerfrost22/superchess/commit/8cfef073734d0a37acab70e74526b7fb6db76900)
+  - Dec 14 · [online: signed seats lock the opponent; only legal opponent actions a…](https://github.com/killerfrost22/superchess/commit/1e2fe5ee31072569b14e6103d0ad76034e951c27)
   - Dec 13 · [bot: power captures in quiescence, Hard at depth 5, forget taken-back…](https://github.com/killerfrost22/superchess/commit/274db6903d0fc93945f07e73bdda758ee302ccb1)
-  - Dec 12 · [Protect game progress and improve power controls across devices](https://github.com/killerfrost22/superchess/commit/bb42150cee552e7b070c601e720f4aff257b8c6d)
-  - Dec 11 · [docs: SPEC §4 describes both online transports](https://github.com/killerfrost22/superchess/commit/09b47c4f0c3a14a0548b3b74f317fc4d52646b76)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
