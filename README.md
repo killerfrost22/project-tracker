@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-16 00:06 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-16 15:22 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,7 +13,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 8 weeks | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 14 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 16 | 0 | 0 | — |
 
 ## Apps
 
@@ -92,13 +92,13 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 14 · JavaScript
+**Active** · last activity Dec 16 · JavaScript
 
 A super gamemode for a regular chess game
 
 - **Latest**:
+  - Dec 16 · [bot: don't start a search iteration that can't finish in time](https://github.com/killerfrost22/superchess/commit/59f6dc5e8d2eb1eaf2c244e835846b37f47a5429)
+  - Dec 15 · [bot: look at capturing Leaps only in quiescence's first two plies](https://github.com/killerfrost22/superchess/commit/7aaa1ea83e7e9df3298a1f22e1c67a2916079a47)
   - Dec 14 · [online: two resignations that cross make a draw; the opponent must pl…](https://github.com/killerfrost22/superchess/commit/8cfef073734d0a37acab70e74526b7fb6db76900)
-  - Dec 14 · [online: signed seats lock the opponent; only legal opponent actions a…](https://github.com/killerfrost22/superchess/commit/1e2fe5ee31072569b14e6103d0ad76034e951c27)
-  - Dec 13 · [bot: power captures in quiescence, Hard at depth 5, forget taken-back…](https://github.com/killerfrost22/superchess/commit/274db6903d0fc93945f07e73bdda758ee302ccb1)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
