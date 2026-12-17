@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-16 15:22 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-17 12:15 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -10,7 +10,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 |---|---|---|---|---|---|
 | [crucible](https://github.com/killerfrost22/crucible) | Quiet for 3 weeks | Nov 24 | 0 | 0 | failing |
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 3 weeks | Nov 21 | 0 | 2 | — |
-| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 3 weeks | Nov 18 | 0 | 0 | failing |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 8 weeks | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
 | [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 16 | 0 | 0 | — |
@@ -49,7 +49,7 @@ find out who is responsible for the public problem and draft email for you
 
 ### HackUmass-26-MealScholar
 
-**Quiet for 3 weeks** · last activity Nov 18 · fork · Python · CI failing
+**Quiet for 4 weeks** · last activity Nov 18 · fork · Python · CI failing
 
 - **Latest**:
   - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
