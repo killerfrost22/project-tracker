@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-17 12:15 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-18 11:51 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,14 +8,30 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 17 | 0 | 2 | — |
 | [crucible](https://github.com/killerfrost22/crucible) | Quiet for 3 weeks | Nov 24 | 0 | 0 | failing |
-| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Quiet for 3 weeks | Nov 21 | 0 | 2 | — |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | failing |
-| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 8 weeks | Oct 19 | 0 | 0 | passing |
-| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 3 weeks | Nov 20 | 0 | 0 | — |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | passing |
+| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
+| [hajimi](https://github.com/killerfrost22/hajimi) | Active | Dec 18 | 0 | 0 | passing |
 | [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 16 | 0 | 0 | — |
 
 ## Apps
+
+### fixplease.work
+
+**Active** · last activity Dec 17 · TypeScript
+
+find out who is responsible for the public problem and draft email for you
+
+- **Latest**:
+  - Dec 17 · [fix: send the email through Gmail and mail links, with the photo atta…](https://github.com/killerfrost22/fixplease.work/commit/632e9f4e887b86792aa9d8a56406dee38692e5cf)
+  - Nov 20 · [docs: gbs.fixplease.work is live; record the go-live checks](https://github.com/killerfrost22/fixplease.work/commit/25284a673e8cc63fccf532ff48378b3a33937a1b)
+  - Nov 20 · [docs: record that production rate limits aren't per visitor](https://github.com/killerfrost22/fixplease.work/commit/270a52117a164af39fc2754b36edbe6a8b3b8e6c)
+- **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
+  - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
+  - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
+- **Links**: [repo](https://github.com/killerfrost22/fixplease.work) · [site](https://fixplease.work)
 
 ### crucible
 
@@ -29,21 +45,6 @@ A MoE style decision helper for small business
   - Nov 16 · [Add the Route 1 lease meeting to Start from an example](https://github.com/killerfrost22/crucible/commit/6e65dcbb4dff900f3ddad5a7ea746925eda16599)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
-
-### fixplease.work
-
-**Quiet for 3 weeks** · last activity Nov 21 · TypeScript
-
-find out who is responsible for the public problem and draft email for you
-
-- **Latest**:
-  - Nov 20 · [docs: gbs.fixplease.work is live; record the go-live checks](https://github.com/killerfrost22/fixplease.work/commit/25284a673e8cc63fccf532ff48378b3a33937a1b)
-  - Nov 20 · [docs: record that production rate limits aren't per visitor](https://github.com/killerfrost22/fixplease.work/commit/270a52117a164af39fc2754b36edbe6a8b3b8e6c)
-  - Nov 20 · [fix: serve a robots.txt; record the Nov 20 live check](https://github.com/killerfrost22/fixplease.work/commit/a086ddcaf3c24f2327b4134482112a5fd3c87b00)
-- **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
-  - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
-  - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
-- **Links**: [repo](https://github.com/killerfrost22/fixplease.work) · [site](https://fixplease.work)
 
 ## Hackathons & prototypes
 
@@ -61,7 +62,7 @@ find out who is responsible for the public problem and draft email for you
 
 ### technica2026-EarthVanguard
 
-**Quiet for 8 weeks** · last activity Oct 19 · JavaScript · CI passing
+**Quiet for 2 months** · last activity Oct 19 · JavaScript · CI passing
 
 We are the of the Earth guardians
 
@@ -77,7 +78,7 @@ We are the of the Earth guardians
 
 ### killerfrost22
 
-**Quiet for 3 weeks** · last activity Nov 20
+**Quiet for 4 weeks** · last activity Nov 20
 
 aha-Myhomepage
 
@@ -89,6 +90,17 @@ aha-Myhomepage
 - **Links**: [repo](https://github.com/killerfrost22/killerfrost22)
 
 ## Other
+
+### hajimi
+
+**Active** · last activity Dec 18 · HTML · CI passing
+
+Hajimi: a 3D cat standoff for the browser. Built game only; play at https://killerfrost22.github.io/hajimi/
+
+- **Latest**:
+  - Dec 18 · [Deploy build 02a7785](https://github.com/killerfrost22/hajimi/commit/bba3d2e0089953b93e201002dd9d60ad592c390c)
+- **Open**: no PRs or issues
+- **Links**: [repo](https://github.com/killerfrost22/hajimi)
 
 ### superchess
 
