@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-18 11:51 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-19 10:57 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,8 +13,8 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 19 | 0 | 0 | passing |
 | [hajimi](https://github.com/killerfrost22/hajimi) | Active | Dec 18 | 0 | 0 | passing |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 16 | 0 | 0 | — |
 
 ## Apps
 
@@ -91,6 +91,19 @@ aha-Myhomepage
 
 ## Other
 
+### superchess
+
+**Active** · last activity Dec 19 · JavaScript · CI passing
+
+A super gamemode for a regular chess game
+
+- **Latest**:
+  - Dec 19 · [page: dark theme by default, whatever the system's setting](https://github.com/killerfrost22/superchess/commit/326458744c21662804bd560a627f77f81d022a27)
+  - Dec 19 · [page: a theme button switches between the light and dark themes](https://github.com/killerfrost22/superchess/commit/0484cc70261ca1140a54267e39cf2e4bbb76ee0d)
+  - Dec 19 · [rules v3: a power turn earns no power; the King's Revive replaces Roy…](https://github.com/killerfrost22/superchess/commit/44674b5810c369f0da1187d8995abb88aef44829)
+- **Open**: no PRs or issues
+- **Links**: [repo](https://github.com/killerfrost22/superchess)
+
 ### hajimi
 
 **Active** · last activity Dec 18 · HTML · CI passing
@@ -98,19 +111,6 @@ aha-Myhomepage
 Hajimi: a 3D cat standoff for the browser. Built game only; play at https://killerfrost22.github.io/hajimi/
 
 - **Latest**:
-  - Dec 18 · [Deploy build 02a7785](https://github.com/killerfrost22/hajimi/commit/bba3d2e0089953b93e201002dd9d60ad592c390c)
+  - Dec 18 · [Deploy build eaa8cf3](https://github.com/killerfrost22/hajimi/commit/4fc054df2a0c34c55af2f1d67d414a844d34de02)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/hajimi)
-
-### superchess
-
-**Active** · last activity Dec 16 · JavaScript
-
-A super gamemode for a regular chess game
-
-- **Latest**:
-  - Dec 16 · [bot: don't start a search iteration that can't finish in time](https://github.com/killerfrost22/superchess/commit/59f6dc5e8d2eb1eaf2c244e835846b37f47a5429)
-  - Dec 15 · [bot: look at capturing Leaps only in quiescence's first two plies](https://github.com/killerfrost22/superchess/commit/7aaa1ea83e7e9df3298a1f22e1c67a2916079a47)
-  - Dec 14 · [online: two resignations that cross make a draw; the opponent must pl…](https://github.com/killerfrost22/superchess/commit/8cfef073734d0a37acab70e74526b7fb6db76900)
-- **Open**: no PRs or issues
-- **Links**: [repo](https://github.com/killerfrost22/superchess)
