@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-20 11:14 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-21 15:20 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,7 +13,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | failing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
-| [hajimi](https://github.com/killerfrost22/hajimi) | Active | Dec 20 | 0 | 0 | passing |
+| [hajimi](https://github.com/killerfrost22/hajimi) | Active | Dec 21 | 0 | 0 | passing |
 | [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 19 | 0 | 0 | passing |
 
 ## Apps
@@ -93,12 +93,14 @@ aha-Myhomepage
 
 ### hajimi
 
-**Active** · last activity Dec 20 · HTML · CI passing
+**Active** · last activity Dec 21 · HTML · CI passing
 
 Hajimi: a 3D cat standoff for the browser. Built game only; play at https://killerfrost22.github.io/hajimi/
 
 - **Latest**:
-  - Dec 20 · [Deploy build 850772c](https://github.com/killerfrost22/hajimi/commit/ae08f55300c5e5523eaf054059848258e5bf9a0b)
+  - Dec 21 · [Deploy build 19327bb](https://github.com/killerfrost22/hajimi/commit/ba9af0d89005c55efa5a2c03ab24aa4cabbb3b4c)
+  - Dec 21 · [Deploy build 19327bb](https://github.com/killerfrost22/hajimi/commit/65c8ab37abf05e870baf7afc9eea2ed3eb86f778)
+  - Dec 21 · [Deploy build 7b595d9](https://github.com/killerfrost22/hajimi/commit/5417dbfcb2cef360ddf0a4ad737964c115e797b9)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/hajimi)
 
