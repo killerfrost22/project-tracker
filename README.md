@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-22 11:00 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-22 13:03 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,7 +8,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
-| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 22 | 0 | 2 | pending |
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 22 | 0 | 2 | passing |
 | [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 22 | 0 | 0 | passing |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | passing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | — |
@@ -19,14 +19,14 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 ### fixplease.work
 
-**Active** · last activity Dec 22 · TypeScript · CI pending
+**Active** · last activity Dec 22 · TypeScript · CI passing
 
 find out who is responsible for the public problem and draft email for you
 
 - **Latest**:
+  - Dec 22 · [docs: CI passes in the Playwright image](https://github.com/killerfrost22/fixplease.work/commit/d3f188ef400bee103196c4135a597609a176f8a3)
+  - Dec 22 · [ci: run the end-to-end tests in the Playwright image](https://github.com/killerfrost22/fixplease.work/commit/1fbce0929917fb0f93e3345903c155d80925a5f5)
   - Dec 22 · [docs: record CI and live checks for bee1874 in TODO](https://github.com/killerfrost22/fixplease.work/commit/49447d28ca6ecc8ce059177cb8c982694e90e500)
-  - Dec 22 · [docs: Photon, the service worker wait, and WebKit tests in README and…](https://github.com/killerfrost22/fixplease.work/commit/bee1874a9a49c471e42a3d608f0d98166e78e581)
-  - Dec 22 · [test: run the end-to-end tests in WebKit as an iPhone](https://github.com/killerfrost22/fixplease.work/commit/e162ac9881f5fb06942e8f52be166ad054833896)
 - **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
   - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
   - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
