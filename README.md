@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-21 15:20 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-22 11:00 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,26 +8,25 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
-| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 17 | 0 | 2 | — |
-| [crucible](https://github.com/killerfrost22/crucible) | Quiet for 3 weeks | Nov 24 | 0 | 0 | failing |
-| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | failing |
-| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | passing |
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 22 | 0 | 2 | pending |
+| [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 22 | 0 | 0 | passing |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | passing |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | — |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
-| [hajimi](https://github.com/killerfrost22/hajimi) | Active | Dec 21 | 0 | 0 | passing |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 19 | 0 | 0 | passing |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 22 | 0 | 0 | passing |
 
 ## Apps
 
 ### fixplease.work
 
-**Active** · last activity Dec 17 · TypeScript
+**Active** · last activity Dec 22 · TypeScript · CI pending
 
 find out who is responsible for the public problem and draft email for you
 
 - **Latest**:
-  - Dec 17 · [fix: send the email through Gmail and mail links, with the photo atta…](https://github.com/killerfrost22/fixplease.work/commit/632e9f4e887b86792aa9d8a56406dee38692e5cf)
-  - Nov 20 · [docs: gbs.fixplease.work is live; record the go-live checks](https://github.com/killerfrost22/fixplease.work/commit/25284a673e8cc63fccf532ff48378b3a33937a1b)
-  - Nov 20 · [docs: record that production rate limits aren't per visitor](https://github.com/killerfrost22/fixplease.work/commit/270a52117a164af39fc2754b36edbe6a8b3b8e6c)
+  - Dec 22 · [docs: record CI and live checks for bee1874 in TODO](https://github.com/killerfrost22/fixplease.work/commit/49447d28ca6ecc8ce059177cb8c982694e90e500)
+  - Dec 22 · [docs: Photon, the service worker wait, and WebKit tests in README and…](https://github.com/killerfrost22/fixplease.work/commit/bee1874a9a49c471e42a3d608f0d98166e78e581)
+  - Dec 22 · [test: run the end-to-end tests in WebKit as an iPhone](https://github.com/killerfrost22/fixplease.work/commit/e162ac9881f5fb06942e8f52be166ad054833896)
 - **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
   - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
   - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
@@ -35,14 +34,14 @@ find out who is responsible for the public problem and draft email for you
 
 ### crucible
 
-**Quiet for 3 weeks** · last activity Nov 24 · TypeScript · CI failing
+**Active** · last activity Dec 22 · TypeScript · CI passing
 
 A MoE style decision helper for small business
 
 - **Latest**:
-  - Nov 24 · [Update the Crucible finals slides and PDF](https://github.com/killerfrost22/crucible/commit/d8170a6aa0e893ea013a99241b3c7120ab9ecaa5)
-  - Nov 16 · [Under the hood: section links keep the build effect running](https://github.com/killerfrost22/crucible/commit/0ae6b799c5b10dc098a1a34e4754c75a985afaf8)
-  - Nov 16 · [Add the Route 1 lease meeting to Start from an example](https://github.com/killerfrost22/crucible/commit/6e65dcbb4dff900f3ddad5a7ea746925eda16599)
+  - Dec 22 · [Merge pull request #2 from killerfrost22/fix/ci-label-and-meeting-retry](https://github.com/killerfrost22/crucible/commit/75814b51e4fdaaea695a58f52a2f134e337cef1e)
+  - Dec 22 · [A reloaded meeting that failed or never started says so at once](https://github.com/killerfrost22/crucible/commit/32617e07ec9d9b8481b9dcd34cbd3d52f8349b4b)
+  - Dec 22 · [Eval and recorder judge a run by its verdict, not by any error event](https://github.com/killerfrost22/crucible/commit/dd9f8b7105dc0d53345afda28f2666d8b00fa2ca)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
 
@@ -50,7 +49,7 @@ A MoE style decision helper for small business
 
 ### HackUmass-26-MealScholar
 
-**Quiet for 4 weeks** · last activity Nov 18 · fork · Python · CI failing
+**Quiet for 4 weeks** · last activity Nov 18 · fork · Python · CI passing
 
 - **Latest**:
   - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
@@ -62,7 +61,7 @@ A MoE style decision helper for small business
 
 ### technica2026-EarthVanguard
 
-**Quiet for 2 months** · last activity Oct 19 · JavaScript · CI passing
+**Quiet for 2 months** · last activity Oct 19 · JavaScript
 
 We are the of the Earth guardians
 
@@ -91,29 +90,16 @@ aha-Myhomepage
 
 ## Other
 
-### hajimi
-
-**Active** · last activity Dec 21 · HTML · CI passing
-
-Hajimi: a 3D cat standoff for the browser. Built game only; play at https://killerfrost22.github.io/hajimi/
-
-- **Latest**:
-  - Dec 21 · [Deploy build 19327bb](https://github.com/killerfrost22/hajimi/commit/ba9af0d89005c55efa5a2c03ab24aa4cabbb3b4c)
-  - Dec 21 · [Deploy build 19327bb](https://github.com/killerfrost22/hajimi/commit/65c8ab37abf05e870baf7afc9eea2ed3eb86f778)
-  - Dec 21 · [Deploy build 7b595d9](https://github.com/killerfrost22/hajimi/commit/5417dbfcb2cef360ddf0a4ad737964c115e797b9)
-- **Open**: no PRs or issues
-- **Links**: [repo](https://github.com/killerfrost22/hajimi)
-
 ### superchess
 
-**Active** · last activity Dec 19 · JavaScript · CI passing
+**Active** · last activity Dec 22 · JavaScript · CI passing
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 19 · [Merge pull request #1 from killerfrost22/modes-engine-surge-shuffle](https://github.com/killerfrost22/superchess/commit/f3f9e4d4e5a79a978d937dd8454aa0a873737197)
-  - Dec 19 · [engine: game options for Power Surge, Shuffle start and time-outs (MO…](https://github.com/killerfrost22/superchess/commit/0bdf60d073020fe7b557608d07e15d9712519ee8)
-  - Dec 19 · [page: dark theme by default, whatever the system's setting](https://github.com/killerfrost22/superchess/commit/326458744c21662804bd560a627f77f81d022a27)
+  - Dec 22 · [Merge pull request #2 from killerfrost22/fix/tap-and-revive](https://github.com/killerfrost22/superchess/commit/7ca437e91ab0453d5c2ddaf04142c0ada0fd0b64)
+  - Dec 22 · [Merge branch 'main' into fix/tap-and-revive](https://github.com/killerfrost22/superchess/commit/da756c80d4c2e517d705f2ebed9d23612e562ad8)
+  - Dec 22 · [Merge pull request #3 from killerfrost22/ci/run-tests](https://github.com/killerfrost22/superchess/commit/101a84dc14d4822d1ac0715fd6b880bda0e91b10)
 - **Open**: no PRs or issues
 - **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
