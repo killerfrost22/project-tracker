@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 11:56 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 12:59 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -97,8 +97,8 @@ aha-Myhomepage
 A super gamemode for a regular chess game
 
 - **Latest**:
+  - Dec 23 · [desktop: Steam Deck checks, and no Esc key named in the desktop version](https://github.com/killerfrost22/superchess/commit/d8a503cf67960ed98492a1bf27ad275c9757bf57)
   - Dec 23 · [Merge pull request #7 from killerfrost22/fix/page-review-dec](https://github.com/killerfrost22/superchess/commit/7a38d7c757a77910dba9dab471c328f1f996479d)
   - Dec 23 · [Online: keep the invite link's note through the other player's moves](https://github.com/killerfrost22/superchess/commit/067bece3b125410dc1e9b92fa63ca9154f2c3f76)
-  - Dec 23 · [Online: a returning host who pressed New game while waiting still fin…](https://github.com/killerfrost22/superchess/commit/02e6678019a962797fda968b3c7c583a1ca45a02)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
