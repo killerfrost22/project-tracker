@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 12:59 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 23:11 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,14 +8,29 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
-| [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 23 | 0 | 0 | passing |
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 23 | 0 | 2 | passing |
-| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 4 weeks | Nov 18 | 0 | 0 | passing |
-| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Quiet for 2 months | Oct 19 | 0 | 0 | — |
+| [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 23 | 0 | 0 | passing |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 23 | 0 | 0 | — |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 23 | 0 | 0 | passing |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 23 | 1 | 0 | pending |
 
 ## Apps
+
+### fixplease.work
+
+**Active** · last activity Dec 23 · TypeScript · CI passing
+
+find out who is responsible for the public problem and draft email for you
+
+- **Latest**:
+  - Dec 23 · [Merge pull request #10 from killerfrost22/fix/csp-and-search-privacy](https://github.com/killerfrost22/fixplease.work/commit/9b31445270be7b33ce227d9323000e9271557f75)
+  - Dec 23 · [Test the HEIC decoder in WebKit too, and let the test harness load bl…](https://github.com/killerfrost22/fixplease.work/commit/a62cfd86681f20a47d11f8e4775c7e03d9f36a61)
+  - Dec 23 · [docs: note that the dev server doesn't send the CSP](https://github.com/killerfrost22/fixplease.work/commit/1f4edb8562a0d73b02e7aff1024f9626a4eaf90b)
+- **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
+  - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
+  - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
+- **Links**: [repo](https://github.com/killerfrost22/fixplease.work) · [site](https://fixplease.work)
 
 ### crucible
 
@@ -30,26 +45,24 @@ A MoE style decision helper for small business
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
 
-### fixplease.work
+## Hackathons & prototypes
 
-**Active** · last activity Dec 23 · TypeScript · CI passing
+### technica2026-EarthVanguard
 
-find out who is responsible for the public problem and draft email for you
+**Active** · last activity Dec 23 · JavaScript
+
+We are the of the Earth guardians
 
 - **Latest**:
-  - Dec 23 · [Merge pull request #9 from killerfrost22/fix/review-findings](https://github.com/killerfrost22/fixplease.work/commit/aa46fce8d445b03d6f4b39a4d3fc05c9844d0949)
-  - Dec 23 · [docs: list the late-photo and error-view checks in the README](https://github.com/killerfrost22/fixplease.work/commit/7587d9415f72a31660dc9df40c4529cddf098401)
-  - Dec 23 · [Word the general error for where it shows](https://github.com/killerfrost22/fixplease.work/commit/6757f47ff8b6cddfb07f9c2bdeebb78708f3a430)
-- **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
-  - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
-  - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
-- **Links**: [repo](https://github.com/killerfrost22/fixplease.work) · [site](https://fixplease.work)
-
-## Hackathons & prototypes
+  - Dec 23 · [Merge pull request #4 from killerfrost22/fix/review-dec](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/ce9cd3cef61a587d82f8e2e97988178d8f78df98)
+  - Dec 23 · [Let the smoke workflow start Chrome on Ubuntu, and say why when Chrom…](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/0f704636b2ba14f835e6eb543e32487d9f0c8195)
+  - Dec 23 · [Rebuild dist with the review fixes](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/f8a85892a050cfbe89c042b98fa52e780117c6ed)
+- **Open**: no PRs or issues
+- **Links**: [repo](https://github.com/killerfrost22/technica2026-EarthVanguard)
 
 ### HackUmass-26-MealScholar
 
-**Quiet for 4 weeks** · last activity Nov 18 · fork · Python · CI passing
+**Quiet for 5 weeks** · last activity Nov 18 · fork · Python · CI passing
 
 - **Latest**:
   - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
@@ -58,20 +71,6 @@ find out who is responsible for the public problem and draft email for you
 - **Open**: no PRs or issues
 - **People**: [@hershey-harsh](https://github.com/hershey-harsh), [@killerfrost22](https://github.com/killerfrost22)
 - **Links**: [repo](https://github.com/killerfrost22/HackUmass-26-MealScholar) · [site](https://mealscholar.health) · [upstream](https://github.com/hershey-harsh/HackUmass-26-MealScholar)
-
-### technica2026-EarthVanguard
-
-**Quiet for 2 months** · last activity Oct 19 · JavaScript
-
-We are the of the Earth guardians
-
-- **Latest**:
-  - Oct 19 · [Bring the website's build status up to date](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/ff5ff14432a937e9e3b2388d6678345e56a55881)
-  - Oct 19 · [Run the smoke suite on pull requests and refresh the docs](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/769dc4db007c99e0399ad510f3a5488494b12bfb)
-  - Oct 19 · [Fix boss bomb damage, pod losses, Puff's mic and audio unlock](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/e63e77dd1ea59688f086ff801c383c23eece2a0b)
-- **Open**: no PRs or issues
-- **People**: [@killerfrost22](https://github.com/killerfrost22), [@ruijie-chen-1](https://github.com/ruijie-chen-1)
-- **Links**: [repo](https://github.com/killerfrost22/technica2026-EarthVanguard)
 
 ## Personal
 
@@ -92,13 +91,14 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 23 · JavaScript · CI passing
+**Active** · last activity Dec 23 · JavaScript · CI pending
 
 A super gamemode for a regular chess game
 
 - **Latest**:
+  - Dec 23 · [page: opening titles (Two Turtles Studio, References, Acknowledgement…](https://github.com/killerfrost22/superchess/commit/c97c208aeb78f867f1d0d7cd1b80726877bbd72b)
+  - Dec 23 · [page: Hint takes a near-best action it can explain, and Solve says wh…](https://github.com/killerfrost22/superchess/commit/95ca2b89ee9012e3c12ec6d903bf968366637d44)
   - Dec 23 · [desktop: Steam Deck checks, and no Esc key named in the desktop version](https://github.com/killerfrost22/superchess/commit/d8a503cf67960ed98492a1bf27ad275c9757bf57)
-  - Dec 23 · [Merge pull request #7 from killerfrost22/fix/page-review-dec](https://github.com/killerfrost22/superchess/commit/7a38d7c757a77910dba9dab471c328f1f996479d)
-  - Dec 23 · [Online: keep the invite link's note through the other player's moves](https://github.com/killerfrost22/superchess/commit/067bece3b125410dc1e9b92fa63ca9154f2c3f76)
-- **Open**: no PRs or issues
+- **Open PRs**: [1](https://github.com/killerfrost22/superchess/pulls)
+  - [#8 Game modes: Power Surge, Shuffle start, Power draft, clocks, Puzzles, and online play with them (v:5)](https://github.com/killerfrost22/superchess/pull/8)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
