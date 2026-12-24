@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 23:11 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-23 23:26 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -96,9 +96,9 @@ aha-Myhomepage
 A super gamemode for a regular chess game
 
 - **Latest**:
+  - Dec 23 · [page: Solve says what a piece attacks by its power, and gives a quiet…](https://github.com/killerfrost22/superchess/commit/8d06e200b927f60c6baa302dae6f42efd3c92d88)
   - Dec 23 · [page: opening titles (Two Turtles Studio, References, Acknowledgement…](https://github.com/killerfrost22/superchess/commit/c97c208aeb78f867f1d0d7cd1b80726877bbd72b)
   - Dec 23 · [page: Hint takes a near-best action it can explain, and Solve says wh…](https://github.com/killerfrost22/superchess/commit/95ca2b89ee9012e3c12ec6d903bf968366637d44)
-  - Dec 23 · [desktop: Steam Deck checks, and no Esc key named in the desktop version](https://github.com/killerfrost22/superchess/commit/d8a503cf67960ed98492a1bf27ad275c9757bf57)
 - **Open PRs**: [1](https://github.com/killerfrost22/superchess/pulls)
   - [#8 Game modes: Power Surge, Shuffle start, Power draft, clocks, Puzzles, and online play with them (v:5)](https://github.com/killerfrost22/superchess/pull/8)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
