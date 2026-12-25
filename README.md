@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-24 21:29 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-25 12:51 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -12,8 +12,8 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 24 | 0 | 2 | passing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
-| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 4 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 24 | 1 | 0 | pending |
+| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 25 | 0 | 0 | passing |
 
 ## Apps
 
@@ -76,7 +76,7 @@ We are the of the Earth guardians
 
 ### killerfrost22
 
-**Quiet for 4 weeks** · last activity Nov 20
+**Quiet for 5 weeks** · last activity Nov 20
 
 aha-Myhomepage
 
@@ -91,14 +91,13 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 24 · JavaScript · CI pending
+**Active** · last activity Dec 25 · JavaScript · CI passing
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 24 · [fixes from a bug hunt: online seats, two tabs of one seat, the move l…](https://github.com/killerfrost22/superchess/commit/d2f8a8c1886af811d935368fd8120accaf2cc940)
-  - Dec 24 · [Merge pull request #8 from killerfrost22/feat/game-modes](https://github.com/killerfrost22/superchess/commit/b6934b333430cb674d998c4f031537354e32815e)
-  - Dec 24 · [tests: online-modes' seat taken back waits for the ring to lock Gil, …](https://github.com/killerfrost22/superchess/commit/08848a2498717ec1f4cd162ae560af6a52f5400c)
-- **Open PRs**: [1](https://github.com/killerfrost22/superchess/pulls)
-  - [#9 King of the hill: a sixth game option (MODES.md I)](https://github.com/killerfrost22/superchess/pull/9)
+  - Dec 25 · [Merge feat/atomic (King of the hill, Three-check, Atomic, protocol v:…](https://github.com/killerfrost22/superchess/commit/98bab7af075a77ca4e5d80ba55f650e61dcc16c0)
+  - Dec 25 · [Merge feat/king-of-the-hill (main's titles and bug-hunt fixes, protoc…](https://github.com/killerfrost22/superchess/commit/6887073725620ceceeb7b5d42ba2eb92fd9fd0dc)
+  - Dec 25 · [online: protocol v:6, as main's v:5 page can't read King of the hill …](https://github.com/killerfrost22/superchess/commit/0765a054c6ed4ca2c25e28f510e217cfbeed385b)
+- **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
