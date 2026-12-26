@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-25 12:51 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-26 11:54 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,7 +13,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 25 | 0 | 0 | passing |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 26 | 1 | 0 | passing |
 
 ## Apps
 
@@ -91,13 +91,15 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 25 · JavaScript · CI passing
+**Active** · last activity Dec 26 · JavaScript · CI passing
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 25 · [Merge feat/atomic (King of the hill, Three-check, Atomic, protocol v:…](https://github.com/killerfrost22/superchess/commit/98bab7af075a77ca4e5d80ba55f650e61dcc16c0)
-  - Dec 25 · [Merge feat/king-of-the-hill (main's titles and bug-hunt fixes, protoc…](https://github.com/killerfrost22/superchess/commit/6887073725620ceceeb7b5d42ba2eb92fd9fd0dc)
-  - Dec 25 · [online: protocol v:6, as main's v:5 page can't read King of the hill …](https://github.com/killerfrost22/superchess/commit/0765a054c6ed4ca2c25e28f510e217cfbeed385b)
-- **Open**: no PRs or issues
+  - Dec 26 · [Merge pull request #26 from killerfrost22/feature/finish-3d](https://github.com/killerfrost22/superchess/commit/cd1e6af370e6c977f7c161703fb62629414385b0)
+  - Dec 26 · [Merge pull request #29 from killerfrost22/fix/puzzle-progress](https://github.com/killerfrost22/superchess/commit/48b9153115b3e8751c6166525684c02f80909106)
+  - Dec 26 · [Merge pull request #27 from killerfrost22/fix/tutorial-interruptions](https://github.com/killerfrost22/superchess/commit/3ea47e071bf405fc51053599912e8e9f8e354492)
+- **Open PRs**: [1](https://github.com/killerfrost22/superchess/pulls)
+  - [#34 Fix five bugs from the December 26 check](https://github.com/killerfrost22/superchess/pull/34) (draft)
+- **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
