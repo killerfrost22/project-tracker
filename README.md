@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-27 12:27 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-28 16:36 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,7 +13,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 27 | 1 | 0 | passing |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 28 | 0 | 0 | passing |
 
 ## Apps
 
@@ -91,15 +91,14 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 27 · JavaScript · CI passing
+**Active** · last activity Dec 28 · JavaScript · CI passing
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 27 · [Merge pull request #37 from killerfrost22/fix/relay-recovery](https://github.com/killerfrost22/superchess/commit/47a5f58b7c7d567eae3feaed617b02bca99018f8)
-  - Dec 27 · [Merge pull request #36 from killerfrost22/fix/cancel-edited-online-re…](https://github.com/killerfrost22/superchess/commit/16e4d6052a19bdd2b3aaf503266e2684a10d97b6)
-  - Dec 27 · [Merge pull request #35 from killerfrost22/fix/page-build-eol](https://github.com/killerfrost22/superchess/commit/4abf48c91c58c862538a4da21590ccc5cbd3ee6e)
-- **Open PRs**: [1](https://github.com/killerfrost22/superchess/pulls)
-  - [#38 Music and sound effects, with an on/off button](https://github.com/killerfrost22/superchess/pull/38) (draft)
+  - Dec 28 · [Merge pull request #40 from killerfrost22/fix/music-offline-resume](https://github.com/killerfrost22/superchess/commit/d73f298ebb9157b32d2596de26b700452b45fa46)
+  - Dec 28 · [Sound: music comes back as soon as the network does, and waits in sil…](https://github.com/killerfrost22/superchess/commit/dea5f4acb40fe72d2079f884df9850b5eb0dffc7)
+  - Dec 28 · [Merge pull request #38 from killerfrost22/feature/sound](https://github.com/killerfrost22/superchess/commit/f0a09243a3eb74cf7e27c2f8f78582588b4da0c6)
+- **Open**: no PRs or issues
 - **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
