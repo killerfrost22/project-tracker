@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-28 16:36 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-30 13:35 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -13,7 +13,7 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
 | [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 28 | 0 | 0 | passing |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 30 | 0 | 0 | pending |
 
 ## Apps
 
@@ -91,14 +91,14 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 28 · JavaScript · CI passing
+**Active** · last activity Dec 30 · JavaScript · CI pending
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 28 · [Merge pull request #40 from killerfrost22/fix/music-offline-resume](https://github.com/killerfrost22/superchess/commit/d73f298ebb9157b32d2596de26b700452b45fa46)
-  - Dec 28 · [Sound: music comes back as soon as the network does, and waits in sil…](https://github.com/killerfrost22/superchess/commit/dea5f4acb40fe72d2079f884df9850b5eb0dffc7)
-  - Dec 28 · [Merge pull request #38 from killerfrost22/feature/sound](https://github.com/killerfrost22/superchess/commit/f0a09243a3eb74cf7e27c2f8f78582588b4da0c6)
+  - Dec 30 · [CI: run the desktop tests, with a Linux build](https://github.com/killerfrost22/superchess/commit/2f8a9ddf247bd5d21ee8dfdc4968a895a534d46f)
+  - Dec 30 · [Desktop test: a controller tap lasts one poll](https://github.com/killerfrost22/superchess/commit/0fbe213cc8be8094a67218ea42a55c10e4c087ba)
+  - Dec 30 · [Fix online recovery, clocks, puzzle progress and game feedback](https://github.com/killerfrost22/superchess/commit/94d9caa7a8762304fc034c1775f697b5e373719d)
 - **Open**: no PRs or issues
 - **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
