@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-30 13:35 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-31 13:54 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -11,9 +11,9 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 | [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 24 | 0 | 0 | passing |
 | [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 24 | 0 | 2 | passing |
 | [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
-| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 5 weeks | Nov 18 | 0 | 0 | passing |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 6 weeks | Nov 18 | 0 | 0 | passing |
 | [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 30 | 0 | 0 | pending |
+| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 31 | 0 | 0 | passing |
 
 ## Apps
 
@@ -62,7 +62,7 @@ We are the of the Earth guardians
 
 ### HackUmass-26-MealScholar
 
-**Quiet for 5 weeks** · last activity Nov 18 · fork · Python · CI passing
+**Quiet for 6 weeks** · last activity Nov 18 · fork · Python · CI passing
 
 - **Latest**:
   - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
@@ -91,14 +91,14 @@ aha-Myhomepage
 
 ### superchess
 
-**Active** · last activity Dec 30 · JavaScript · CI pending
+**Active** · last activity Dec 31 · JavaScript · CI passing
 
 A super gamemode for a regular chess game
 
 - **Latest**:
-  - Dec 30 · [CI: run the desktop tests, with a Linux build](https://github.com/killerfrost22/superchess/commit/2f8a9ddf247bd5d21ee8dfdc4968a895a534d46f)
-  - Dec 30 · [Desktop test: a controller tap lasts one poll](https://github.com/killerfrost22/superchess/commit/0fbe213cc8be8094a67218ea42a55c10e4c087ba)
-  - Dec 30 · [Fix online recovery, clocks, puzzle progress and game feedback](https://github.com/killerfrost22/superchess/commit/94d9caa7a8762304fc034c1775f697b5e373719d)
+  - Dec 31 · [Docs: the Linux build has been played on Ubuntu](https://github.com/killerfrost22/superchess/commit/4c7f8d2f662d295dc6a201297b8d1c36888ab9d0)
+  - Dec 30 · [Merge pull request #44 from killerfrost22/feature/new-theme](https://github.com/killerfrost22/superchess/commit/71ff8756413d5dd4454cd8e7c7ab396dbd3ecd04)
+  - Dec 30 · [Music and sounds made from the owner's new main theme](https://github.com/killerfrost22/superchess/commit/0acb7b839a23b160e1cc7360853f81a383c077b8)
 - **Open**: no PRs or issues
 - **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
 - **Links**: [repo](https://github.com/killerfrost22/superchess)
