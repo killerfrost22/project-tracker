@@ -1,6 +1,6 @@
 # Joseph's Project Tracker
 
-Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2026-12-31 13:54 EST**.
+Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Data as of **2027-01-01 13:56 EST**.
 
 > Published from the GitHub API every day. Private repos aren't listed.
 
@@ -8,38 +8,37 @@ Public GitHub projects of [@killerfrost22](https://github.com/killerfrost22). Da
 
 | Project | Status | Last activity | Open PRs | Open issues | CI |
 |---|---|---|---|---|---|
-| [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 24 | 0 | 0 | passing |
-| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 24 | 0 | 2 | passing |
-| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24 | 0 | 0 | passing |
-| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 6 weeks | Nov 18 | 0 | 0 | passing |
-| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Quiet for 5 weeks | Nov 20 | 0 | 0 | — |
-| [superchess](https://github.com/killerfrost22/superchess) | Active | Dec 31 | 0 | 0 | passing |
+| [crucible](https://github.com/killerfrost22/crucible) | Active | Dec 24, 2026 | 0 | 0 | passing |
+| [fixplease.work](https://github.com/killerfrost22/fixplease.work) | Active | Dec 24, 2026 | 0 | 2 | passing |
+| [technica2026-EarthVanguard](https://github.com/killerfrost22/technica2026-EarthVanguard) | Active | Dec 24, 2026 | 0 | 0 | passing |
+| [HackUmass-26-MealScholar](https://github.com/killerfrost22/HackUmass-26-MealScholar) | Quiet for 6 weeks | Nov 18, 2026 | 0 | 0 | passing |
+| [killerfrost22](https://github.com/killerfrost22/killerfrost22) | Active | Jan 1 | 0 | 0 | — |
 
 ## Apps
 
 ### crucible
 
-**Active** · last activity Dec 24 · TypeScript · CI passing
+**Active** · last activity Dec 24, 2026 · TypeScript · CI passing
 
 A MoE style decision helper for small business
 
 - **Latest**:
-  - Dec 24 · [Merge pull request #5 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/crucible/commit/398452f71d3bb2bc686731c1c4d0de15e5a4d8f3)
-  - Dec 24 · [Update Vite to 8.3.7](https://github.com/killerfrost22/crucible/commit/cb9a6cb48a7ed11df7957ac49e7aeb60871c05f6)
-  - Dec 23 · [Merge pull request #4 from killerfrost22/fix/eval-claims-and-live-reload](https://github.com/killerfrost22/crucible/commit/aa29566a5c30b00c19e424dd876cb83512813b2c)
+  - Dec 24, 2026 · [Merge pull request #5 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/crucible/commit/398452f71d3bb2bc686731c1c4d0de15e5a4d8f3)
+  - Dec 24, 2026 · [Update Vite to 8.3.7](https://github.com/killerfrost22/crucible/commit/cb9a6cb48a7ed11df7957ac49e7aeb60871c05f6)
+  - Dec 23, 2026 · [Merge pull request #4 from killerfrost22/fix/eval-claims-and-live-reload](https://github.com/killerfrost22/crucible/commit/aa29566a5c30b00c19e424dd876cb83512813b2c)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/crucible) · [site](https://terp.study)
 
 ### fixplease.work
 
-**Active** · last activity Dec 24 · TypeScript · CI passing
+**Active** · last activity Dec 24, 2026 · TypeScript · CI passing
 
 find out who is responsible for the public problem and draft email for you
 
 - **Latest**:
-  - Dec 24 · [Merge pull request #11 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/fixplease.work/commit/3f7debc2039702e768a591e961c26d1ecf95e990)
-  - Dec 24 · [Update DOMPurify and Vite to patched versions](https://github.com/killerfrost22/fixplease.work/commit/72b53a593bd1321ead5a15c9dd744c5e5d58ad47)
-  - Dec 23 · [Merge pull request #10 from killerfrost22/fix/csp-and-search-privacy](https://github.com/killerfrost22/fixplease.work/commit/9b31445270be7b33ce227d9323000e9271557f75)
+  - Dec 24, 2026 · [Merge pull request #11 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/fixplease.work/commit/3f7debc2039702e768a591e961c26d1ecf95e990)
+  - Dec 24, 2026 · [Update DOMPurify and Vite to patched versions](https://github.com/killerfrost22/fixplease.work/commit/72b53a593bd1321ead5a15c9dd744c5e5d58ad47)
+  - Dec 23, 2026 · [Merge pull request #10 from killerfrost22/fix/csp-and-search-privacy](https://github.com/killerfrost22/fixplease.work/commit/9b31445270be7b33ce227d9323000e9271557f75)
 - **Open issues**: [2](https://github.com/killerfrost22/fixplease.work/issues)
   - [#8 Remove a teammate's personal email address from the public repo](https://github.com/killerfrost22/fixplease.work/issues/8)
   - [#7 Commit metadata exposes personal email addresses](https://github.com/killerfrost22/fixplease.work/issues/7)
@@ -49,25 +48,25 @@ find out who is responsible for the public problem and draft email for you
 
 ### technica2026-EarthVanguard
 
-**Active** · last activity Dec 24 · JavaScript · CI passing
+**Active** · last activity Dec 24, 2026 · JavaScript · CI passing
 
 We are the of the Earth guardians
 
 - **Latest**:
-  - Dec 24 · [Merge pull request #5 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/0cf7bbc92b974121fff47cf17c12f0581f1f3914)
-  - Dec 24 · [Give the Puff's-memory smoke check time for a slow software renderer](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/9afe3a42c923e560f5bed5f33e73f3cdc70ac94f)
-  - Dec 24 · [Rebuild dist](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/9e4ca09fb03a5713bae5fa20005e7842ee37b088)
+  - Dec 24, 2026 · [Merge pull request #5 from killerfrost22/fix/review-dec24](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/0cf7bbc92b974121fff47cf17c12f0581f1f3914)
+  - Dec 24, 2026 · [Give the Puff's-memory smoke check time for a slow software renderer](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/9afe3a42c923e560f5bed5f33e73f3cdc70ac94f)
+  - Dec 24, 2026 · [Rebuild dist](https://github.com/killerfrost22/technica2026-EarthVanguard/commit/9e4ca09fb03a5713bae5fa20005e7842ee37b088)
 - **Open**: no PRs or issues
 - **Links**: [repo](https://github.com/killerfrost22/technica2026-EarthVanguard)
 
 ### HackUmass-26-MealScholar
 
-**Quiet for 6 weeks** · last activity Nov 18 · fork · Python · CI passing
+**Quiet for 6 weeks** · last activity Nov 18, 2026 · fork · Python · CI passing
 
 - **Latest**:
-  - Nov 18 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
-  - Nov 18 · [Remove sign-in and UMass Dining data; nutrition comes from USDA only](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/f7c5a91121591bcd28a73e55cbcb11386a906d1b)
-  - Nov 15 · [Merge pull request #174 from hershey-harsh/landing-videos-head](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/5112f9683b90c929aa8047a233e84dabd85ac23f)
+  - Nov 18, 2026 · [Merge pull request #1 from killerfrost22/remove-login-umass-data](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/b0b7d135cd08768860aeea96a69fc8be073029d3)
+  - Nov 18, 2026 · [Remove sign-in and UMass Dining data; nutrition comes from USDA only](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/f7c5a91121591bcd28a73e55cbcb11386a906d1b)
+  - Nov 15, 2026 · [Merge pull request #174 from hershey-harsh/landing-videos-head](https://github.com/killerfrost22/HackUmass-26-MealScholar/commit/5112f9683b90c929aa8047a233e84dabd85ac23f)
 - **Open**: no PRs or issues
 - **People**: [@hershey-harsh](https://github.com/hershey-harsh), [@killerfrost22](https://github.com/killerfrost22)
 - **Links**: [repo](https://github.com/killerfrost22/HackUmass-26-MealScholar) · [site](https://mealscholar.health) · [upstream](https://github.com/hershey-harsh/HackUmass-26-MealScholar)
@@ -76,29 +75,14 @@ We are the of the Earth guardians
 
 ### killerfrost22
 
-**Quiet for 5 weeks** · last activity Nov 20
+**Active** · last activity Jan 1
 
 aha-Myhomepage
 
 - **Latest**:
-  - Nov 20 · [Update README to streamline personal info](https://github.com/killerfrost22/killerfrost22/commit/af5f2a822c0cd82d53bda6e89f1c6e4ce08ae4da)
-  - Nov 20 · [Update icon display settings in README](https://github.com/killerfrost22/killerfrost22/commit/7f80a1b196bceb7d4483fa24197712b9c05258d9)
-  - Nov 20 · [Update tech icons in README.md](https://github.com/killerfrost22/killerfrost22/commit/42318aace03b8cacca09daa12c7cc3f666f4cebf)
+  - Jan 1 · [Update README cards](https://github.com/killerfrost22/killerfrost22/commit/71a04b6645c1ed703f84f3d46903e394b404adb5)
+  - Jan 1 · [Generate the stats cards with GitHub Actions](https://github.com/killerfrost22/killerfrost22/commit/703e9f466e1075de7084d77bc1ef447b72c25efc)
+  - Jan 1 · [Update README with new learning and remove hackathons](https://github.com/killerfrost22/killerfrost22/commit/c5a9fa0e889a188596e0ddd9eac0961705b2bf9c)
 - **Open**: no PRs or issues
+- **People**: [@killerfrost22](https://github.com/killerfrost22), [@github-actions[bot]](https://github.com/github-actions[bot])
 - **Links**: [repo](https://github.com/killerfrost22/killerfrost22)
-
-## Other
-
-### superchess
-
-**Active** · last activity Dec 31 · JavaScript · CI passing
-
-A super gamemode for a regular chess game
-
-- **Latest**:
-  - Dec 31 · [Docs: the Linux build has been played on Ubuntu](https://github.com/killerfrost22/superchess/commit/4c7f8d2f662d295dc6a201297b8d1c36888ab9d0)
-  - Dec 30 · [Merge pull request #44 from killerfrost22/feature/new-theme](https://github.com/killerfrost22/superchess/commit/71ff8756413d5dd4454cd8e7c7ab396dbd3ecd04)
-  - Dec 30 · [Music and sounds made from the owner's new main theme](https://github.com/killerfrost22/superchess/commit/0acb7b839a23b160e1cc7360853f81a383c077b8)
-- **Open**: no PRs or issues
-- **People**: [@killerfrost22](https://github.com/killerfrost22), [@claude](https://github.com/claude)
-- **Links**: [repo](https://github.com/killerfrost22/superchess)
